@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Maris Coin — Intro</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      width: 100%;
+      overflow: hidden;
+      background-color: #000;
+      font-family: sans-serif;
+    }
+    #preloader {
+      position: fixed;
+      top:0; left:0;
+      width:100%;
+      height:100%;
+      background-color:#000;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      flex-direction: column;
+      color:white;
+      z-index: 9999;
+    }
+    #progress-bar {
+      width: 300px;
+      height: 10px;
+      border: 1px solid #555;
+      border-radius: 5px;
+      margin-top: 20px;
+      overflow: hidden;
+    }
+    #progress-bar-inner {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #00F5FF, #1E90FF);
+      transition: width 0.2s;
+    }
+    #video-container {
+      display: none;
+      position: relative;
+      width: 100%;
+      height: 100%;
+      background-color: #000;
+    }
+    #intro-video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    #goto-home {
+      position: absolute;
+      bottom: 30px;
+      right: 30px;
+      padding: 12px 28px;
+      font-weight: bold;
+      font-size: 16px;
+      color: #00F5FF;
+      text-transform: uppercase;
+      border: 2px solid #00F5FF;
+      border-radius: 12px;
+      background: rgba(0,0,0,0.2);
+      cursor: pointer;
+      box-shadow: 0 0 20px #00F5FF, 0 0 40px #1E90FF;
+      transition: all 0.3s ease;
+    }
+    #goto-home:hover {
+      background: rgba(0,245,255,0.2);
+      box-shadow: 0 0 30px #00F5FF, 0 0 60px #1E90FF;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <div id="preloader">
+    <div>Loading... <span id="percent">0%</span></div>
+    <div id="progress-bar">
+      <div id="progress-bar-inner"></div>
+    </div>
+  </div>
+
+  <div id="video-container">
+    <video id="intro-video" src="assets/figure.mp4" autoplay muted></video>
+    <div id="goto-home">Go to Homepage</div>
+  </div>
+
+  <script>
+    // Preloader animation
+    let progress = 0;
+    let percentText = document.getElementById('percent');
+    let progressBarInner = document.getElementById('progress-bar-inner');
+    let preloader = document.getElementById('preloader');
+    let videoContainer = document.getElementById('video-container');
+    let introVideo = document.getElementById('intro-video');
+    let gotoBtn = document.getElementById('goto-home');
+    let redirected = false;
+
+    function redirectHome() {
+      if (!redirected) {
+        redirected = true;
+        window.location.href = 'index.html';
+      }
+    }
+
+    let preloadInterval = setInterval(() => {
+      progress += Math.floor(Math.random()*5) + 1; // random increment
+      if (progress >= 100) progress = 100;
+      percentText.textContent = progress + '%';
+      progressBarInner.style.width = progress + '%';
+
+      if (progress >= 100) {
+        clearInterval(preloadInterval);
+        preloader.style.display = 'none';
+        videoContainer.style.display = 'block';
+        introVideo.play();
+      }
+    }, 80);
+
+    // Video ended redirect
+    introVideo.addEventListener('ended', redirectHome);
+
+    // Button click redirect
+    gotoBtn.addEventListener('click', redirectHome);
+  </script>
+
+</body>
+</html>

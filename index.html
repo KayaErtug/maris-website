@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Maris Coin — Learn. Earn. Join the Humanoid Era.</title>
+    <meta name="description" content="Maris Coin: A human-first, transparent, utility-driven community in the humanoid robotics era. Learn with quests, earn points, claim a fair TGE allocation." />
+    <meta property="og:title" content="Maris Coin" />
+    <meta property="og:description" content="Learn. Earn. Join the Humanoid Era." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/og-image.png" />
+    <link rel="icon" href="/favicon.ico" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              p: { 1:'#00091c', 2:'#00081c', 3:'#00071b', 4:'#00081b', 5:'#00091d', 6:'#00061a' },
+              accent: {
+                turquoise: '#00F5FF',
+                blue: '#1E90FF',
+                purple: '#7B2CBF'
+              }
+            },
+            boxShadow: {
+              glow: '0 0 40px rgba(255,255,255,0.08)',
+              neon: '0 0 30px rgba(0,245,255,0.6)'
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      .glass { backdrop-filter: saturate(150%) blur(12px); background: linear-gradient(180deg, rgba(255,255,255,0.08), rgba(255,255,255,0.03)); border: 1px solid rgba(255,255,255,0.1); }
+      .grid-fade { background:
+        radial-gradient(600px 300px at 20% 10%, rgba(30,144,255,0.15), transparent),
+        radial-gradient(600px 300px at 80% 0%, rgba(0,245,255,0.12), transparent);
+      }
+    </style>
+  </head>
+  <body class="bg-p-1 text-slate-100 selection:bg-accent-turquoise/20">
+    <!-- Top bar notice -->
+    <div class="w-full border-b border-white/5 bg-p-2/70 backdrop-blur text-xs text-slate-300">
+      <div class="mx-auto max-w-7xl px-6 py-2 flex items-center justify-center text-center">
+        All quests, rewards, airdrops and referrals run only on the <a class="ml-1 underline decoration-accent-blue hover:opacity-80" href="https://app.mariscoin.com">App</a>.
+      </div>
+    </div>
+
+    <!-- Nav -->
+    <header class="sticky top-0 z-30 border-b border-white/5 bg-p-2/70 backdrop-blur">
+      <div class="mx-auto max-w-7xl px-6 py-4 flex items-center justify-between">
+        <a href="#top" class="flex items-center gap-3 font-semibold tracking-tight">
+          <img src="assets/logo2_maris_coin.png"
+               alt="Maris Coin Logo"
+               class="h-9 w-9 rounded-full shadow-neon ring-1 ring-accent-turquoise/40"
+               loading="lazy" />
+          <span class="text-accent-turquoise">Maris Coin</span>
+        </a>
+        <nav class="hidden md:flex items-center gap-6 text-sm">
+          <a href="#features" class="hover:text-accent-blue">Why Maris?</a>
+          <a href="#steps" class="hover:text-accent-blue">5 Steps</a>
+          <a href="#tokenomics" class="hover:text-accent-blue">Tokenomics</a>
+          <a href="#governance" class="hover:text-accent-blue">Governance</a>
+          <a href="#faq" class="hover:text-accent-blue">FAQ</a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <a href="https://app.mariscoin.com" class="inline-flex items-center rounded-xl border border-accent-blue px-4 py-2 text-sm hover:bg-accent-blue/20 shadow-neon">App</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="start" class="relative overflow-hidden">
+      <div class="absolute inset-0 grid-fade pointer-events-none"></div>
+      <div class="pointer-events-none absolute -right-20 -top-24 h-96 w-96 rounded-full"
+           style="background:radial-gradient(circle, rgba(0,245,255,0.2) 0%, rgba(30,144,255,0.08) 45%, transparent 70%);"></div>
+      <div class="mx-auto max-w-7xl px-6 py-24 lg:py-32 flex flex-col md:flex-row items-center gap-12">
+        <div class="max-w-3xl">
+          <h1 class="text-4xl font-extrabold tracking-tight sm:text-6xl">
+            Learn. Earn. <span class="text-accent-blue">Join the Humanoid Era.</span>
+          </h1>
+          <p class="mt-6 text-lg text-slate-300">
+            A Japanese-led, human-first crypto community building real utility for humanoid robotics.
+            Simple quests and micro-lessons help you earn points toward a fair TGE allocation on
+            <strong class="text-accent-turquoise">Q1 2026</strong>.
+          </p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="https://app.mariscoin.com" class="inline-flex items-center rounded-xl bg-accent-blue px-6 py-3 font-semibold text-white shadow-neon hover:bg-accent-blue/80 transition">Open App</a>
+            <a href="#features" class="inline-flex items-center rounded-xl border border-accent-turquoise px-6 py-3 hover:bg-accent-turquoise/10">Learn More</a>
+          </div>
+          <p class="mt-4 text-xs text-slate-400">Disclaimer: This is not financial advice. Rewards are for participation; prices may change.</p>
+        </div>
+        <div class="flex-shrink-0">
+          <img src="assets/Maris_Coin_socs_1.png"
+               alt="Maris Coin Promo"
+               class="rounded-2xl shadow-neon w-[420px]"
+               loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="mx-auto max-w-7xl px-6 py-20">
+      <div class="grid gap-6 md:grid-cols-3">
+        <div class="glass rounded-2xl p-6 border border-accent-blue/30">
+          <h3 class="text-xl font-semibold text-accent-turquoise">Why Maris?</h3>
+          <p class="mt-2 text-slate-300">We simplify crypto, reward real participation, and keep ethics at the core — inspired by Japan’s precision and craft.</p>
+        </div>
+        <div class="glass rounded-2xl p-6 border border-accent-blue/30">
+          <h3 class="text-xl font-semibold text-accent-turquoise">Quests → Points → Allocation</h3>
+          <p class="mt-2 text-slate-300">Daily check-ins, micro-lessons, partner quests, and referrals. Points translate into a fair TGE allocation.</p>
+        </div>
+        <div class="glass rounded-2xl p-6 border border-accent-blue/30">
+          <h3 class="text-xl font-semibold text-accent-turquoise">Security & Ethics</h3>
+          <p class="mt-2 text-slate-300">Audits, privacy-first design, anti-bot protections, and transparent contracts.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Steps -->
+    <section id="steps" class="mx-auto max-w-7xl px-6 py-20">
+      <h2 class="text-3xl font-bold">Start in 5 Steps</h2>
+      <ol class="mt-8 grid gap-6 md:grid-cols-5">
+        <li class="glass rounded-2xl p-5"><span class="text-slate-300 font-semibold">1.</span> Sign up / Sign in</li>
+        <li class="glass rounded-2xl p-5"><span class="text-slate-300 font-semibold">2.</span> Watch a micro-lesson → pass a quiz</li>
+        <li class="glass rounded-2xl p-5"><span class="text-slate-300 font-semibold">3.</span> Complete simple quests</li>
+        <li class="glass rounded-2xl p-5"><span class="text-slate-300 font-semibold">4.</span> Invite friends</li>
+        <li class="glass rounded-2xl p-5"><span class="text-slate-300 font-semibold">5.</span> Earn points → Fair TGE allocation</li>
+      </ol>
+      <p class="mt-6 text-sm text-slate-400">Note: All activities are available only inside the App.</p>
+    </section>
+
+    <!-- Tokenomics -->
+    <section id="tokenomics" class="mx-auto max-w-7xl px-6 py-20">
+      <div class="glass rounded-2xl p-6">
+        <h2 class="text-3xl font-bold">Tokenomics (Draft)</h2>
+        <p class="mt-2 text-slate-300">Final allocations will be announced before TGE.</p>
+        <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div class="rounded-xl border border-white/10 p-4"><div class="text-sm text-slate-400">Community & Quests</div><div class="mt-1 text-2xl font-semibold">35%</div></div>
+          <div class="rounded-xl border border-white/10 p-4"><div class="text-sm text-slate-400">Team (Vesting)</div><div class="mt-1 text-2xl font-semibold">15%</div></div>
+          <div class="rounded-xl border border-white/10 p-4"><div class="text-sm text-slate-400">R&D / Partnerships</div><div class="mt-1 text-2xl font-semibold">20%</div></div>
+          <div class="rounded-xl border border-white/10 p-4"><div class="text-sm text-slate-400">Liquidity</div><div class="mt-1 text-2xl font-semibold">15%</div></div>
+          <div class="rounded-xl border border-white/10 p-4"><div class="text-sm text-slate-400">Treasury & Reserve</div><div class="mt-1 text-2xl font-semibold">10%</div></div>
+          <div class="rounded-xl border border-white/10 p-4"><div class="text-sm text-slate-400">Advisors (Vesting)</div><div class="mt-1 text-2xl font-semibold">5%</div></div>
+        </div>
+        <p class="mt-4 text-xs text-slate-400">Example formula: Personal Allocation = (Your Points / Total Points) × TGE Pool</p>
+      </div>
+    </section>
+
+    <!-- Governance & Ethics -->
+    <section id="governance" class="mx-auto max-w-7xl px-6 py-20">
+      <div class="grid gap-6 md:grid-cols-2">
+        <div class="glass rounded-2xl p-6">
+          <h3 class="text-2xl font-bold">Governance</h3>
+          <p class="mt-2 text-slate-300">Critical decisions by voting: module priorities, partner seasons, allocation multipliers, and treasury usage.</p>
+        </div>
+        <div class="glass rounded-2xl p-6">
+          <h3 class="text-2xl font-bold">Ethics</h3>
+          <p class="mt-2 text-slate-300">Respect for privacy and beliefs, anti-bot protections, child-safe policies, and public audit reports.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="mx-auto max-w-7xl px-6 py-20">
+      <h2 class="text-3xl font-bold">FAQ</h2>
+      <div class="mt-8 grid gap-3">
+        <details class="glass rounded-xl p-4">
+          <summary class="cursor-pointer font-semibold">Is Maris an exchange?</summary>
+          <p class="mt-2 text-slate-300">No. Maris is a token promotion & community platform.</p>
+        </details>
+        <details class="glass rounded-xl p-4">
+          <summary class="cursor-pointer font-semibold">When is the launch?</summary>
+          <p class="mt-2 text-slate-300">March 6, 2026 (TGE).</p>
+        </details>
+        <details class="glass rounded-xl p-4">
+          <summary class="cursor-pointer font-semibold">How do I earn?</summary>
+          <p class="mt-2 text-slate-300">Do quests, learn with micro-lessons, invite friends, and hold certain NFTs → earn points → fair TGE allocation.</p>
+        </details>
+        <details class="glass rounded-xl p-4">
+          <summary class="cursor-pointer font-semibold">Will staking be available?</summary>
+          <p class="mt-2 text-slate-300">Yes, planned. Rates and limits will be published after audits, before contracts go live.</p>
+        </details>
+      </div>
+    </section>
+
+    <footer class="border-t border-white/5">
+      <div class="mx-auto max-w-7xl px-6 py-10 text-sm text-slate-400 flex flex-col md:flex-row items-center justify-between gap-4">
+        <p>© <span id="y"></span> Maris Coin. All rights reserved.</p>
+        <div class="flex items-center gap-4">
+          <a href="#" class="hover:text-accent-blue">Privacy</a>
+          <a href="#" class="hover:text-accent-blue">Terms</a>
+          <a href="#" class="hover:text-accent-blue">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <noscript>
+      Please enable JavaScript. This site uses JavaScript for visual enhancements.
+    </noscript>
+    <script>document.getElementById('y').textContent = new Date().getFullYear()</script>
+  </body>
+</html>
